@@ -1,0 +1,10 @@
+[
+  {
+    "name": "SSTEEL Settings",
+    "settings": [
+      {"type":"text","id":"header_logo_alt","label":"Texto alternativo logo","default":"SSTEEL COLLECTION"},
+      {"type":"color","id":"color_primary","label":"Color dorado","default":"#D4AF37"},
+      {"type":"color","id":"color_bg","label":"Color fondo principal","default":"#0B0B0C"}
+    ]
+  }
+]

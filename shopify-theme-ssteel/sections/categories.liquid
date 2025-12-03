@@ -1,0 +1,14 @@
+<section class="categories">
+  <div class="container">
+    <h2 class="section-title">Categorías</h2>
+    <div class="categories-grid">
+      {% assign cats = "Cadenas,Aretes,Anillos,Collares,Pulseras,Tobilleras,Sets" | split: "," %}
+      {% for c in cats %}
+        <a class="cat-card" href="/collections/{{ c | handleize }}">
+          <div class="cat-icon">{{ c | slice: 0,1 }}</div>
+          <div class="cat-title">{{ c }}</div>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

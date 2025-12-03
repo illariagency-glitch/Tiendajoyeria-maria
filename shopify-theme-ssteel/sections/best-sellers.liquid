@@ -1,0 +1,15 @@
+<section class="best-sellers">
+  <div class="container">
+    <h2 class="section-title">Best Sellers</h2>
+    <div class="products-grid">
+      {% assign bs = collections['best-sellers'] %}
+      {% if bs and bs.products.size > 0 %}
+        {% for product in bs.products limit:4 %}
+          {% include 'product-card' with product %}
+        {% endfor %}
+      {% else %}
+        <p class="muted">Aún no hay productos destacados. Añade productos a la colección "best-sellers".</p>
+      {% endif %}
+    </div>
+  </div>
+</section>

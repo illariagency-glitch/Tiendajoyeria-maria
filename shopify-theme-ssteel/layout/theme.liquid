@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{{ page_title }} — {{ shop.name }}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link href="{{ 'theme.css' | asset_url }}" rel="stylesheet" type="text/css" />
+    <script src="{{ 'theme.js' | asset_url }}" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-logo" href="/">
+          <img src="{{ 'logo.png' | asset_url }}" alt="{{ shop.name }} logo">
+        </a>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="/collections/all">Tienda</a></li>
+            <li><a href="/pages/nosotros">Nosotros</a></li>
+            <li><a href="/pages/contacto">Contacto</a></li>
+            <li><a href="/blogs/news">Blog</a></li>
+          </ul>
+        </nav>
+        <div class="header-cta">
+          <a class="btn gold" href="/collections/coleccion-exclusiva">Ver Colección Exclusiva</a>
+        </div>
+      </div>
+    </header>
+
+    <main role="main">
+      {{ content_for_layout }}
+    </main>
+
+    {% section 'footer' %}
+  </body>
+</html>

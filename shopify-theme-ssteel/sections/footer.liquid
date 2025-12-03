@@ -1,0 +1,22 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="{{ 'logo.png' | asset_url }}" alt="{{ shop.name }}">
+    </div>
+    <div class="footer-links">
+      <ul>
+        <li><a href="/pages/nosotros">Nosotros</a></li>
+        <li><a href="/pages/politicas">Políticas</a></li>
+        <li><a href="/pages/faq">Preguntas Frecuentes</a></li>
+        <li><a href="/pages/contacto">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-meta">
+      <div class="payments">Medios de pago</div>
+      <div class="socials">Síguenos: <a href="#">Instagram</a> · <a href="#">Facebook</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">© {{ 'now' | date: "%Y" }} {{ shop.name }} — Todos los derechos reservados.</div>
+  </div>
+</footer>

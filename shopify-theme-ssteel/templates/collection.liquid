@@ -1,0 +1,9 @@
+<div class="collection-template container">
+  <h1 class="collection-title">{{ collection.title }}</h1>
+  <div class="collection-description">{{ collection.description }}</div>
+  <div class="products-grid">
+    {% for product in collection.products %}
+      {% include 'product-card' with product %}
+    {% endfor %}
+  </div>
+</div>

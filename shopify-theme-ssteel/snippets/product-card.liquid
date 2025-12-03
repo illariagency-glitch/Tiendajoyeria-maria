@@ -1,0 +1,14 @@
+<article class="product-card">
+  <a href="{{ product.url }}">
+    <div class="product-media">
+      <img src="{{ product.featured_image | img_url: '800x' }}" alt="{{ product.title }}">
+    </div>
+    <div class="product-info">
+      <h3>{{ product.title }}</h3>
+      <div class="price">{{ product.price | money }}</div>
+      {% if product.tags contains 'edicion-exclusiva' %}
+        <span class="tag">Edición exclusiva</span>
+      {% endif %}
+    </div>
+  </a>
+</article>
